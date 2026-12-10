@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":28.48,"west":80.96,"north":28.49,"east":80.97},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6614547521",28.48644,80.9605,"","amenity/community_centre"],["way/703791993",28.48827,80.96808,"KC Medical","amenity/hospital"]]}

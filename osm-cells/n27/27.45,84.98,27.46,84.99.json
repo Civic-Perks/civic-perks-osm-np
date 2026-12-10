@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":27.45,"west":84.98,"north":27.46,"east":84.99},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3485179840",27.45049,84.98045,"","aeroway/helipad"],["way/559517803",27.45052,84.98053,"","amenity/hospital"]]}

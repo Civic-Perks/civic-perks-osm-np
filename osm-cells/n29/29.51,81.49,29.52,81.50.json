@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":29.51,"west":81.49,"north":29.52,"east":81.5},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8336969026",29.51802,81.49183,"","amenity/water_point"],["way/896876171",29.51909,81.49446,"","man_made/reservoir_covered"]]}

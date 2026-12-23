@@ -4,159 +4,168 @@
   "iso": "NP",
   "name": "Nepal"
  },
- "at": "2026-12-09T10:58:54Z",
+ "at": "2026-12-23T16:46:06Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 174861,
+ "count": 174875,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 10651,
-   "bytes": 899764,
-   "south": 26.3495,
+   "count": 10650,
+   "bytes": 899720,
+   "south": 26.3497,
    "north": 26.7952
   },
   {
    "file": "places/part-0002.json",
    "count": 10911,
-   "bytes": 899780,
+   "bytes": 899793,
    "south": 26.7951,
    "north": 27.381
   },
   {
    "file": "places/part-0003.json",
-   "count": 11002,
-   "bytes": 899721,
+   "count": 10999,
+   "bytes": 899813,
    "south": 27.3809,
-   "north": 27.5485
+   "north": 27.5487
   },
   {
    "file": "places/part-0004.json",
-   "count": 11562,
+   "count": 11370,
    "bytes": 899745,
-   "south": 27.5484,
-   "north": 27.6231
+   "south": 27.5486,
+   "north": 27.6271
   },
   {
    "file": "places/part-0005.json",
-   "count": 12466,
-   "bytes": 899724,
-   "south": 27.6231,
-   "north": 27.656
+   "count": 12819,
+   "bytes": 899769,
+   "south": 27.627,
+   "north": 27.6532
   },
   {
    "file": "places/part-0006.json",
-   "count": 11074,
-   "bytes": 899720,
-   "south": 27.6559,
-   "north": 27.6761
+   "count": 10943,
+   "bytes": 899731,
+   "south": 27.6531,
+   "north": 27.6759
   },
   {
    "file": "places/part-0007.json",
-   "count": 11133,
-   "bytes": 899786,
-   "south": 27.676,
-   "north": 27.6912
+   "count": 11120,
+   "bytes": 899839,
+   "south": 27.6758,
+   "north": 27.691
   },
   {
    "file": "places/part-0008.json",
-   "count": 11234,
-   "bytes": 899763,
-   "south": 27.6911,
-   "north": 27.713
+   "count": 11218,
+   "bytes": 899771,
+   "south": 27.6909,
+   "north": 27.7129
   },
   {
    "file": "places/part-0009.json",
-   "count": 11235,
-   "bytes": 899746,
-   "south": 27.7129,
-   "north": 27.7385
+   "count": 11215,
+   "bytes": 899794,
+   "south": 27.7128,
+   "north": 27.7384
   },
   {
    "file": "places/part-0010.json",
-   "count": 11055,
-   "bytes": 899747,
+   "count": 11065,
+   "bytes": 900008,
    "south": 27.7384,
-   "north": 27.8421
+   "north": 27.8416
   },
   {
    "file": "places/part-0011.json",
-   "count": 9313,
-   "bytes": 899800,
-   "south": 27.842,
-   "north": 28.0412
+   "count": 9310,
+   "bytes": 899732,
+   "south": 27.8415,
+   "north": 28.0411
   },
   {
    "file": "places/part-0012.json",
-   "count": 9637,
-   "bytes": 899721,
-   "south": 28.0411,
-   "north": 28.1674
+   "count": 9631,
+   "bytes": 899768,
+   "south": 28.041,
+   "north": 28.167
   },
   {
    "file": "places/part-0013.json",
-   "count": 10943,
-   "bytes": 899793,
-   "south": 28.1673,
-   "north": 28.2229
+   "count": 10936,
+   "bytes": 899778,
+   "south": 28.1669,
+   "north": 28.2227
   },
   {
    "file": "places/part-0014.json",
-   "count": 11028,
-   "bytes": 899772,
-   "south": 28.2228,
-   "north": 28.4271
+   "count": 11031,
+   "bytes": 899789,
+   "south": 28.2226,
+   "north": 28.4252
   },
   {
    "file": "places/part-0015.json",
-   "count": 10730,
-   "bytes": 899732,
-   "south": 28.427,
-   "north": 28.9622
+   "count": 10732,
+   "bytes": 899724,
+   "south": 28.4252,
+   "north": 28.9591
   },
   {
    "file": "places/part-0016.json",
-   "count": 9633,
-   "bytes": 899728,
-   "south": 28.9622,
-   "north": 29.807
+   "count": 9631,
+   "bytes": 899902,
+   "south": 28.959,
+   "north": 29.801
   },
   {
    "file": "places/part-0017.json",
-   "count": 1254,
-   "bytes": 101145,
-   "south": 29.807,
-   "north": 34.0658
+   "count": 1294,
+   "bytes": 104414,
+   "south": 29.801,
+   "north": 30.4697
   }
  ],
- "bytes": 14497187,
+ "bytes": 14501090,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
   "row": "[id, lat, lon, name, kind]",
   "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
-  "count": 19638,
+  "count": 19639,
   "parts": [
    {
     "file": "cities/part-0001.json",
     "count": 10503,
-    "bytes": 899752,
+    "bytes": 899824,
     "south": 26.3989,
-    "north": 28.277
+    "north": 28.2769
    },
    {
     "file": "cities/part-0002.json",
-    "count": 9135,
-    "bytes": 640848,
-    "south": 28.277,
+    "count": 9136,
+    "bytes": 641089,
+    "south": 28.2769,
     "north": 30.4349
    }
   ],
-  "bytes": 1540600
+  "bytes": 1540913
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T16:46:06Z",
+  "count": 2398,
+  "routes": 55,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-np",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 27914
+ "cells": 27660
 }

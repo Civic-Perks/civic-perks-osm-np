@@ -4,8 +4,9 @@ The named places and the cities of **Nepal** (NP), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 174,861 places in 17 part(s) of this repository
-- 19,638 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 174,875 places in 17 part(s) of this repository
+- 19,639 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 2,398 transport stops and 55 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **28 cities**, **269 towns** and 19,341 smaller settlements, 19,638 rows in all:
+The cities and towns this repository names — **28 cities**, **269 towns** and 19,342 smaller settlements, 19,639 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -62,8 +63,8 @@ The cities and towns this repository names — **28 cities**, **269 towns** and 
 | Danaiphant | town | 28.2258 | 84.3825 |
 | Dhulachaur | town | 29.4911 | 81.7269 |
 | Dhārchula | town | 29.8491 | 80.5415 |
-| Ila Village | town | 29.0601 | 82.5778 |
-| Ila Village | town | 29.0837 | 82.6449 |
+| Ila Village | town | 29.0580 | 82.5719 |
+| Ila Village | town | 29.0581 | 82.5720 |
 | Jogbani | town | 26.3989 | 87.2642 |
 | Kalika Bajar | town | 28.6532 | 80.4517 |
 | kauchhe | town | 27.0731 | 86.0089 |
@@ -87,7 +88,7 @@ The cities and towns this repository names — **28 cities**, **269 towns** and 
 | Rupadiya | town | 28.0130 | 81.5972 |
 | Sahaji | town | 28.2381 | 84.3689 |
 | Shuklagandaki | town | 28.0371 | 84.0849 |
-| Sihorawa | town | 27.4678 | 83.1081 |
+| Sihorawa | town | 27.4677 | 83.1077 |
 | Sipaghat | town | 27.7434 | 85.6006 |
 | Sonauli | town | 27.4719 | 83.4662 |
 | Syauli | town | 29.2921 | 80.6154 |
